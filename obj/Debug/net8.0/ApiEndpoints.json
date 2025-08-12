@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "MyNote.Controllers.NoteController",
+    "Method": "Add",
+    "RelativePath": "api/Note/add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "note",
+        "Type": "MyNote.Models.Note",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyNote.Controllers.NoteController",
+    "Method": "GetAll",
+    "RelativePath": "api/Note/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyNote.Controllers.NoteController",
+    "Method": "Delete",
+    "RelativePath": "api/Note/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "note",
+        "Type": "MyNote.Models.Note",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MyNote.Controllers.NoteController",
+    "Method": "Update",
+    "RelativePath": "api/Note/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "note",
+        "Type": "MyNote.Models.Note",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
